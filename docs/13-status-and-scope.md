@@ -1,6 +1,6 @@
 # 13. Status and scope
 
-A snapshot of Quintti on **26 November 2026**, written for someone who has to decide whether it is worth funding and who should be able to check every claim. It says what exists, how each part was verified, what does not exist, and what a "semi-stable beta" does and does not promise.
+A snapshot of Quintti on **27 November 2026**, written for someone who has to decide whether it is worth funding and who should be able to check every claim. It says what exists, how each part was verified, what does not exist, and what a "semi-stable beta" does and does not promise.
 
 For the open work, in order, see [09-state-and-next-steps.md](09-state-and-next-steps.md). For how it works inside, [03-contract-design.md](03-contract-design.md) and [04-architecture-and-stack.md](04-architecture-and-stack.md).
 
@@ -32,9 +32,9 @@ The problem it addresses, in the words of the product: the money belongs to ever
 | **Errors are blamed on the right contract** | A deposit that the token rejects is not shown as a treasury rule | Found by measuring testnet. The tests fail when the check is removed |
 | **A collective assembly** | A 2-of-3 Stellar multi-signature account can be the assembly, and council rotation can be made to wait ([decisions/0017](decisions/0017-a-collective-assembly.md)) | On testnet, `scripts/demo-multisig-assembly.ps1`: one signature is refused by the network and two are accepted. Announcing, executing and cancelling a rotation each succeeded with two signatures. **Only a script can do it; the app cannot** |
 | **Deployment for a building** | `scripts/deploy-treasury.ps1` deploys a treasury with the roles you give it. It only shows the plan unless told to execute | Run on testnet. Its validations were tried against bad input |
-| **Quality gates** | Format and lint for the contract, lint, types and build for the app, 308 app tests, CI on `main`, `dev` and `shipit` | Green on the latest commit of all three branches |
+| **Quality gates** | Format and lint for the contract, lint, types and build for the app, 308 app tests, CI on `main` and `dev` | Green on the latest commit of both branches |
 
-Size at this date: about 1,150 lines of contract code and 1,880 of contract tests; a contract that compiles to 27 KB; 20 written design decisions; 106 commits by two authors, 33 of them since 8 November, after the hackathon.
+Size at this date: about 1,150 lines of contract code and 1,880 of contract tests; a contract that compiles to 27 KB; 20 written design decisions; more than 110 commits by two authors, about 40 of them since 8 November, after the hackathon.
 
 ## What does not exist
 

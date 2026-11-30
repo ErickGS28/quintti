@@ -2,14 +2,6 @@
 
 A step-by-step guide to put a Quintti treasury on Stellar mainnet as an unaudited beta, with symbolic funds. Read [decision 0018](decisions/0018-mainnet-as-an-opt-in-beta.md) first. Nothing here has been run on mainnet yet: every step marked *to verify* needs checking when it is done.
 
-## What counts for Ship It
-
-The bonus asks for "a contract or app on mainnet with a real transaction made from your product". The smallest honest version:
-
-1. A treasury contract deployed on mainnet.
-2. One transaction that calls it, signed from the web app on a mainnet build. Setting a budget line from the Reglas screen is enough: it costs a network fee and moves no funds.
-3. The explorer link of that transaction, in the form `https://stellar.expert/explorer/public/tx/...`.
-
 ## Before you start
 
 | Need | Detail |

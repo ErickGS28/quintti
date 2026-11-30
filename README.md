@@ -5,17 +5,14 @@
 A shared treasury for residential buildings, with the assembly's rules built into the account. Built on Stellar and Soroban.
 
 > **Status: semi-stable beta, testnet only, unaudited.** The contract and the web app work end to end on Stellar testnet and are tested on every push. No real building has used it, and it must not hold real money. What exists, how each part was checked and what does not exist are in [docs/13-status-and-scope.md](docs/13-status-and-scope.md). Built for the Código Cordillera hackathon (BAF x Stellar) and developed since.
-## Ship It, November 2026
 
-For the Ship It challenge (BAF x Stellar, 23 to 27 November 2026) the project moved from a hackathon demo to something anyone can open, check and build on, still on testnet:
+## What else it does
 
 - **Continuous integration** on every push: contract tests, format and lint, and the web app's lint, types, tests and build.
 - **A collective assembly.** A 2-of-3 multi-signature account can be the assembly, and council rotation can be made to wait ([decision 0017](docs/decisions/0017-a-collective-assembly.md)). Shown on testnet by a script; the app cannot do it yet.
 - **A building with a name, expenses with words, several buildings by link and deposits from the app**, all without a server ([12-buildings-and-links.md](docs/12-buildings-and-links.md)).
-- **A vault for the "Bóveda" mission.** A separate contract holds XLM and pays a share, once per account, to whoever presents the code; the app has a page for it at `/boveda` ([decision 0021](docs/decisions/0021-a-vault-for-ship-it.md)). On testnet: [`CAFRW3R4...M274H`](https://stellar.expert/explorer/testnet/contract/CAFRW3R4IACGOX62V7WGXEYFXHUIVLNHGBXG7CGKDX42LSXNCR4M274H).
 - **A two-minute demo walkthrough** ([docs/08-demo-walkthrough.md](docs/08-demo-walkthrough.md)).
 
-A plan to launch on mainnet for this challenge only exists, undecided and not run ([docs/11-shipit-mainnet-plan.md](docs/11-shipit-mainnet-plan.md)). Nothing is deployed there.
 ## The problem
 
 In most residential buildings, owners pay a monthly fee into an account they cannot inspect. One person, the administrator, decides how it is spent. The budget the assembly approves is a recommendation, invoices arrive weeks later as a PDF or a spreadsheet, and when the administrator changes, the history is lost. The money belongs to everyone, but control belongs to very few.
@@ -53,7 +50,6 @@ Start with [docs/README.md](docs/README.md). Recommended reading order: idea, vi
 | [docs/08-demo-walkthrough.md](docs/08-demo-walkthrough.md) | A two-minute walk through one full expense |
 | [docs/09-state-and-next-steps.md](docs/09-state-and-next-steps.md) | Where we are, the gaps between code and demo, and what comes next |
 | [docs/10-mainnet-launch.md](docs/10-mainnet-launch.md) | Putting a treasury on mainnet as an unaudited beta, step by step |
-| [docs/11-shipit-mainnet-plan.md](docs/11-shipit-mainnet-plan.md) | The plan to launch on mainnet for the Ship It challenge only. Optional, not decided |
 | [docs/12-buildings-and-links.md](docs/12-buildings-and-links.md) | How a building is created, shared and opened, with no server |
 | [docs/13-status-and-scope.md](docs/13-status-and-scope.md) | What exists today, how each claim was checked, what does not exist, and what a semi-stable beta promises |
 | [CHANGELOG.md](CHANGELOG.md) | Current state and history of changes |
